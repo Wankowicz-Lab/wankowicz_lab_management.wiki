@@ -1,6 +1,6 @@
 Accre is the cluster system managed by Vanderbilt. This is where we will do most of our CPU-based computing (think bioinformatic analyses, qFit development, ect). 
 
-Once you have requested access, go (here to log in for the first time)[https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup]
+Once you have requested access, go [here to log in for the first time](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup).
 
 MAKE SURE YOU RESET YOUR PASSWORD (accre_password change)
 
