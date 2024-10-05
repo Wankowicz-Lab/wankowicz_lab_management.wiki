@@ -10,7 +10,7 @@ You can then create or activate your conda environment (conda create -n my_env o
 
 Running Jupyter Notebooks:
 
-You can run a jupyter notebook through the visualization portal (http://portal.accre.vanderbilt.edu/), although we’ve been having trouble launching conda environments with it
+You can run a jupyter notebook through the [visualization portal](http://portal.accre.vanderbilt.edu/), although we’ve been having trouble launching conda environments with it
 The other way to run a notebook is:
 
 Running a Notebook without Visualization portal:
