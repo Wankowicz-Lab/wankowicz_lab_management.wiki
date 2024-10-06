@@ -11,9 +11,9 @@ Conda/Mamba: `wget https://github.com/conda-forge/miniforge/releases/latest/down
 
 You can then install them by running `bash <shell_installer_file_you_just_downloaded>`
 
-You can then create or activate your conda environment (conda create -n my_env or conda activate my_env).
+You can then create or activate your conda environment (`conda create -n my_env` and `conda activate my_env`).
 
-Running Jupyter Notebooks:
+## **Running Jupyter Notebooks:**
 
 You can run a jupyter notebook through the [visualization portal](http://portal.accre.vanderbilt.edu/), although we’ve been having trouble launching conda environments with it.
 
