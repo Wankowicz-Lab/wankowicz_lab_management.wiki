@@ -37,7 +37,7 @@ The other way to run a notebook is through submitting a job to ACCRE.
 
 XDG_RUNTIME_DIR=""
 
-#below code is in case you have miniforge installed, change the path below if you have conda/miniconda
+#below code is in case you have miniforge installed, change the path below if you have a different package manager
 source ~/miniforge3/etc/profile.d/conda.sh 
 conda activate water #replace with your desired environment (make sure jupyter is installed in the env)
 
