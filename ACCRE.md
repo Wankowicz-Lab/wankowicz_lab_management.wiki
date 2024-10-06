@@ -37,7 +37,7 @@ The other way to run a notebook is through submitting a job to ACCRE.
 
 XDG_RUNTIME_DIR=""
 
-#i have miniforge installed, change the path below if you have conda/miniconda
+#below code is in case you have miniforge installed, change the path below if you have conda/miniconda
 source ~/miniforge3/etc/profile.d/conda.sh 
 conda activate water #replace with your desired environment (make sure jupyter is installed in the env)
 
@@ -46,7 +46,7 @@ jupyter-notebook --ip=$(hostname -i) --port=8898
 #the port number is arbitrary, you should pick a random port number (between 10000 and 65536)
 ```
 
-* Run this script with sbatch jupyter.slurm
+* Run this script (you can name it `jupyter.slurm`) with `sbatch jupyter.slurm`
 * Once the script is running, check the output jupyter_output.out  It should look something like this:
 
 ```
@@ -80,5 +80,5 @@ jupyter-notebook --ip=$(hostname -i) --port=8898
 ```
 
 * The above message means that a jupyter server is running on node <insert_job_node_id>. Now, we just have to tunnel into the node that is running this server on node 8898 (or whatever port you specified)
-* Open a fresh terminal and login by: ssh -L 8000:cn1261:8898 [vunetid@login.accre.vanderbilt.edu](mailto:vunetid@login.accre.vanderbilt.edu) Here, 8000 is the port on your local computer (you can pick it), cn1261 is the node my job is running on, you can check this with squeue -u vunetid. 8898 is the jupyter port I specified in the first script.
+* Open a fresh terminal and login by: ssh -L 8000:cn1261:8898 [vunetid@login.accre.vanderbilt.edu](mailto:vunetid@login.accre.vanderbilt.edu) Here, 8000 is the port on your local computer (you can pick it), cn1261 is the node the launched job is running on, you can check this with squeue -u vunetid. 8898 is the jupyter port we've specified in the first script.
 * Once you login, open a browser on you computer and type localhost:8000 (or whatever node you specified in the ssh login). It will ask for a passkey, which can be seen in the jupyter output file with the line `http://10.0.32.63:8898/tree?token=ecb71fba4f6312851e97ccc2a19904ebfb672b5dec465c54`. The passkey is everything after `token=`.
