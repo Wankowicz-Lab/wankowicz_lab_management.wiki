@@ -22,10 +22,13 @@ You will find many papers roughly organized by project in the drive or share in 
 
 
 **Before Day 1:**
+
 Get on Slack (Stephanie should send you an invite)
+
 Get access to Wankowicz lab github
 
 **Day 1:**
+
 Get connected to Vanderbilt's internet and computing resources
 
 Wifi: You will connect and use VUGuest. The password is VUGuest.
@@ -45,6 +48,7 @@ Get added to the lab calendar
 [Update your contact information](https://docs.google.com/spreadsheets/d/1U9Xqj8WStOJ9nssZ2Q6f8vopiObox8S1w1N4XCUOI2o/edit?gid=0#gid=0)
 
 **Week 1:**
+
 Meet with Stephanie
 
 Discuss project goals, papers to read, daily/weekly goals (we will meet more frequently when you are first getting set up!)
@@ -54,6 +58,7 @@ Set up weekly 1-on-1
 Mark any days you will be out of the lab on the google calendar (make an all-day event) 
 
 **During the rotation:**
+
 Meet 1:1 with every lab member to get to know them. Stephanie will reimburse food and drink up to $10/person per meeting.
 
 Attend seminars around Vanderbilt - See lab calendar or talk with Stephanie
