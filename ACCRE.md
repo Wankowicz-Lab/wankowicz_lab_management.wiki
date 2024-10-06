@@ -39,7 +39,7 @@ XDG_RUNTIME_DIR=""
 
 #below code is in case you have miniforge installed, change the path below if you have a different package manager
 source ~/miniforge3/etc/profile.d/conda.sh 
-conda activate water #replace with your desired environment (make sure jupyter is installed in the env)
+conda activate water #replace with your desired environment #(make sure jupyter is installed in the env)
 
 cd $HOME
 jupyter-notebook --ip=$(hostname -i) --port=8898 
