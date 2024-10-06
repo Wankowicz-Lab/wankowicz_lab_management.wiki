@@ -7,7 +7,7 @@ MAKE SURE YOU RESET YOUR PASSWORD (accre_password change)
 The majority of our work involves managing Conda environments (alternatively, miniconda or mamba). You can install either conda/miniconda/mamba using:
 
 Miniconda: `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`
-Conda/Mamba: `wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh`
+'\n'Conda/Mamba: `wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh`
 
 You can then install them by running `bash <shell_installer_file_you_just_downloaded>`
 
