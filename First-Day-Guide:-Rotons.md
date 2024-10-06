@@ -45,5 +45,4 @@ Mark any days you will be out of the lab on the google calendar (make an all-day
 
 **During the rotation:**
 Meet 1:1 with every lab member to get to know them. Stephanie will reimburse food and drink up to $10/person per meeting.
-[Make an iLab Account. Connect it to the Wankowicz Lab](https://vanderbilt.corefacilities.org/landing/2191)
 Attend seminars around Vanderbilt - See lab calendar or talk with Stephanie
