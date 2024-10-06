@@ -23,26 +23,28 @@ The other way to run a notebook is through submitting a job to ACCRE.
 
 * Create a jupyter script as below:
 
-`#!/bin/bash`
-`#SBATCH --job-name=jupyter`
-`#SBATCH --output=jupyter_output.out`
-`#SBATCH --ntasks=1`
-`#SBATCH --cpus-per-task=4`
-`#SBATCH --mem=12G`
-`#SBATCH --time=12:00:00`
-`#SBATCH --partition=production`
+```
+#!/bin/bash
+#SBATCH --job-name=jupyter
+#SBATCH --output=jupyter_output.out
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=12G
+#SBATCH --time=12:00:00
+#SBATCH --partition=production
 
-`#the partition and configurations can be adjusted based on need. The above requests 4 cpu cores`
+#the partition and configurations can be adjusted based on need. The above requests 4 cpu cores
 
-`XDG_RUNTIME_DIR=""`
+XDG_RUNTIME_DIR=""
 
-`#i have miniforge installed, change the path below if you have conda/miniconda`
-`source ~/miniforge3/etc/profile.d/conda.sh `
-`conda activate water #replace with your desired environment (make sure jupyter is installed in the env)`
+#i have miniforge installed, change the path below if you have conda/miniconda
+source ~/miniforge3/etc/profile.d/conda.sh 
+conda activate water #replace with your desired environment (make sure jupyter is installed in the env)
 
-`cd $HOME`
-`jupyter-notebook --ip=$(hostname -i) --port=8898 `
-`#the port number is arbitrary, you should pick a random port number (between 10000 and 65536)`
+cd $HOME
+jupyter-notebook --ip=$(hostname -i) --port=8898 
+#the port number is arbitrary, you should pick a random port number (between 10000 and 65536)
+```
 
 * Run this script with sbatch jupyter.slurm
 * Once the script is running, check the output jupyter_output.out  It should look something like this:
