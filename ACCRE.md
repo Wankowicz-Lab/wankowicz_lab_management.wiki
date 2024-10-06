@@ -1,4 +1,4 @@
-Accre is the cluster system managed by Vanderbilt. This is where we will do most of our CPU and GPU-based computing (think bioinformatic analyses, qFit development, machine learning etc.).
+Accre is the cluster system managed by Vanderbilt. This is where we will do most of our CPU and GPU-based computing (think bioinformatic analyses, qFit development, machine learning etc.). More info here: [ACCRE](https://help.accre.vanderbilt.edu/index.php?title=Overview).
 
 Once you have requested access, go [here to log in for the first time](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup).
 
