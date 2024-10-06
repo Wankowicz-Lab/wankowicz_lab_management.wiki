@@ -1,1 +1,1 @@
-Welcome to the wankowicz_lab_management wiki!
+## Welcome to the Wankowicz Lab
