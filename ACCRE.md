@@ -43,7 +43,7 @@ conda activate water #replace with your desired environment (make sure jupyter i
 
 cd $HOME
 jupyter-notebook --ip=$(hostname -i) --port=8898 
-#the port number is arbitrary, you should pick a random port number (between 10000 and 65536)
+#the port number is arbitrary, you should pick a random port number (between 1000 and 65536)
 ```
 
 * Run this script (you can name it `jupyter.slurm`) with `sbatch jupyter.slurm`
