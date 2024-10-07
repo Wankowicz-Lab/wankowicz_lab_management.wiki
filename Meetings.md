@@ -4,7 +4,7 @@ There are two meetings within the Wankowicz Lab:
 
 As we are small, these will fluctuate between journal clubs, internal speakers, and external speakers. They are also a time to discuss lab business. 
 
-**2) 1-on-1s with Stephanie***
+**2) 1-on-1s with Stephanie**
 
 Everyone is assigned a 45 minute weekly check in with Stepahnie. I will do my best to hold the time I assigned, but due to travel or other commitmenets, I may need to move things around. This is not the only time we will meet, but this is dedicated time to MAKE SURE we meet weekly. If you cannot make that meeting time, please suggest a new time via the calendar or message me and I will re-schedule.
 
