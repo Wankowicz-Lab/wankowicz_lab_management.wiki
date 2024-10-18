@@ -58,3 +58,7 @@ Avoid the instinct to focus on the gatekeeping role of review and instead try to
 Re-read the review with an eye towards the reaction of the most junior author. Try to be empathetic to their point of view.
 
 Does your review follow the [FAST (Focused, Appropriate, Specific, Transparent) principles](https://asapbio.org/fast-principles) to foster a positive preprint feedback culture
+
+Other helpful information: 
+
+[Giving constructive feedback](https://elifesciences.org/articles/78424?utm_source=feedly&utm_medium=webfeeds)
