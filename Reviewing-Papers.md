@@ -1,26 +1,21 @@
 **Reading the paper**
-
 Read the paper fully, making notes about what is clear and what is not.
 
-Note technical issues, such as:
+_Note technical issues, such as:_
 Are there experiments or analyses that should be done (or reframed)?
-
 Do the authors describe new methods? If yes, how do these methods compare to existing methods?
 
-Note stylistic issues, such as:
-are the figures and accompanying legends clear?
-
+_Note stylistic issues, such as:_
+Are the figures and accompanying legends clear?
 Spelling/grammar errors
-
 Are acronyms used excessively and without justifiable reason?
-
 Are there any missing or incorrect citations?
 
-Composing the review
+**Composing the review**
 
 When formatting a first draft of a review, create three sections:
 
-**Summary**
+_Summary_
 Write 3-5 sentences on the major goals of the paper
 State the major successes of the paper.
 “The major success of the paper is in developing a new model for side chain conformational heterogeneity”.
