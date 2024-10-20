@@ -31,32 +31,40 @@ Get on Slack (Stephanie should send you an invite)
 Get access to Google Drive folder (wetlab only)/Github
 
 **Day 1: ** 
-Get connected to Vanderbilt's internet and computing resources 
 
 Wifi: You will connect and use VUGuest. The password is VUGuest. 
 
-VU VPN: Because we are a Vanderbilt University lab but located at Vanderbilt University Medical Center, you must connect to VU VPN to access internal information. More information [here](https://www.vanderbilt.edu/cybersecurity/services/remote-access-ssl-vpn/). 
+VU VPN: Because we are a Vanderbilt University lab located at Vanderbilt University Medical Center, you must connect to VU VPN to access internal information. More information [here](https://www.vanderbilt.edu/cybersecurity/services/remote-access-ssl-vpn/). 
+
 The printer is LH735A. The DHCP address is 10.105.12.127. You must be connected to the VU VPN to print. 
 
-If computational, [register with ACCRE and take appropriate training](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup) ACCRE Registration: https://dashboard.accre.vanderbilt.edu/ See Stephanie’s bashrc file in the shared google drive Get familiar with your computer 
+If computational, [request ACCRE account and put yourself under the Wankowicz Lab](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup). See Stephanie’s bashrc file in the wiki
 
 Get a tour of the lab and Light Hall!
 
 Get added to the lab calendar 
+
 [Update your contact information](https://docs.google.com/spreadsheets/d/1U9Xqj8WStOJ9nssZ2Q6f8vopiObox8S1w1N4XCUOI2o/edit?gid=0#gid=0)
 
 Week 1: 
-Meet with Stephanie Discuss project goals, papers to read, weekly goals (we will meet more frequently when you are first getting set up!) 
-
-Complete all lab safety training. [Chemical and Physical Safety Training](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vanderbilt.edu%2Fehs%2Ftraining%2F%23Chemical-Safety-Training&data=05%7C02%7Cstephanie.wankowicz%40vanderbilt.edu%7Ce5517b58f0c24095acf108dca73244d1%7Cba5a7f39e3be4ab3b45067fa80faecad%7C0%7C0%7C638569081590486298%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=kULH9eJpvmxq1k5f4StPZVca3wSI0EyrJHrxVUZIdtc%3D&reserved=0) [Biosafety 101](https://www.vanderbilt.edu/ehs/training/#Biosafety-Training:~:text=in%20Oracle%20Learn.-,Click%20here.,-This%20course%20is) 
+Meet with Stephanie. Discuss project goals, papers to read, and weekly goals (we will meet more frequently when you are first getting set up!) 
 
 Set up bi-weekly 1-on-1 with Stephanie
 
-Mark the hours you will be  lab on the undergraduate lab calendar. 
+Mark the hours you will be lab on the undergraduate lab calendar. 
 
 Request access to SBGrid for your computer (allow you to get things like coot, pymol, and other structure software): https://sbgrid.org//members/registration/
 
 Month 1: 
+
+If computational, [take appropriate ACCRE trainings](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup) 
+
+Complete all lab safety training. [Chemical and Physical Safety Training](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.vanderbilt.edu%2Fehs%2Ftraining%2F%23Chemical-Safety-Training&data=05%7C02%7Cstephanie.wankowicz%40vanderbilt.edu%7Ce5517b58f0c24095acf108dca73244d1%7Cba5a7f39e3be4ab3b45067fa80faecad%7C0%7C0%7C638569081590486298%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&sdata=kULH9eJpvmxq1k5f4StPZVca3wSI0EyrJHrxVUZIdtc%3D&reserved=0) [Biosafety 101](https://www.vanderbilt.edu/ehs/training/#Biosafety-Training:~:text=in%20Oracle%20Learn.-,Click%20here.,-This%20course%20is) 
+
+By Month 3:
+
 Meet 1:1 with every lab member to get to know them. Stephanie will reimburse food and drink up to $10/person per meeting. 
 
-Read the following key papers. They can all be found on Google Drive: A Medicinal Chemist’s Guide to Molecular Interactions Making sense of chaos: Conformational Entropy
+Read the following key papers. They can all be found on Google Drive: 
+A Medicinal Chemist’s Guide to Molecular Interactions 
+Making sense of chaos: Conformational Entropy
