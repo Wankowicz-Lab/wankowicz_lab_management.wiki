@@ -11,6 +11,8 @@ Conda/Mamba: `wget https://github.com/conda-forge/miniforge/releases/latest/down
 
 You can then install them by running `bash <shell_installer_file_you_just_downloaded>`
 
+After this you want to run `miniforge/bin/conda init' and then exit and relogin to your shell.
+
 You can then create or activate your conda environment (`conda create -n my_env` and `conda activate my_env`).
 
 ## **Running Jupyter Notebooks:**
