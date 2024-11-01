@@ -6,19 +6,21 @@ This document's first part guides the lab, and the second part is a checklist of
 
 
 **1) Communication**
+
 The majority of the lab’s communication is through Slack. The only reason to contact me via email is if you are communicating with me and someone else on Slack. If you are working with someone and you want to connect with them through Slack - let me know. We can connect their account or get them one.
 
 **2) Lab Safety**
+
 Below is information on trainings you will need to do. The lab has a first aid kit, an eye wash, and a chemical shower in the hallway. Please familiarize yourself with all items. If you think there is an emergency, do not hesitate to call me (781-572-1675). 
 
 **3) Project Progress**
-We track all project progress in GitHub using the projects feature. Each lab member will have a project tracker shared with Stephanie. Links to code, figure outputs, an protocols should be tracked through there (linking issues and project progress).
+
+We track all project progress in GitHub using repositories. Each lab member will have a project tracker shared with Stephanie. Links to code, figure outputs, and ideas should be tracked through there (linking issues and project progress). Larger documents (papers, presentations, check-ins, proposals, ect) should be shared via google drive.
 
 **4) Wetlab Protocols**
+
 Wetlab protocols are shared within the google folder. Everyone should have access to everyone else’s lab protocols. Plasmid information will be tracked through Snapgene. 
 
-**5)Papers**
-The drive contains many papers roughly organized by project. I think these papers are relevant to a project—they provide background information or parallel approaches. If you are working on a project, you should read those papers.
 
 	
 
