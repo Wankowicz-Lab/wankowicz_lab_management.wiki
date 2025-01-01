@@ -2,7 +2,10 @@ Welcome to the Wankowicz lab!
 
 As we are new, this and all documents are working documents. If you feel something is missing, add it to this document (no need to ask me). 
 
-This document's first part guides the lab, and the second part is a checklist of things to do on your first day, week, and month. Please see lab expectations [here](https://drive.google.com/drive/folders/16BMB7f1xe0v5tLFQDPUHT6oMD11Yr_5t). Please read the one associated with your job title -- you and Stephanie will sign this on day 1.  
+The first part of this document guides the lab, and the second part is a checklist of things to do on your first day, week, and month. Other documentation including papers, wet lab protocols, etc can be found [here](https://drive.google.com/drive/folders/1pJn2tx-UeIxxKug1Aa9A29xSFILTWL0Z). 
+
+
+Please see lab expectations [here](https://drive.google.com/drive/folders/16BMB7f1xe0v5tLFQDPUHT6oMD11Yr_5t). Please read the one associated with your job title -- you and Stephanie will sign this on day 1.  
 
 
 **1) Communication**
