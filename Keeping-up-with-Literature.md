@@ -1,4 +1,4 @@
-I approach literature in the following way:
+Keeping up with the literature is incredibly important but can be daunting. You need to figure out what works for you. I like to take notes and review them; some people like to keep track digitally. To identify what to read, I take the following steps:
 
 
 **Title:** use[ Feedly](https://feedly.com/) to scan title
