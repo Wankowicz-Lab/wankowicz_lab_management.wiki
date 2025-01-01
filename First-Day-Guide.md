@@ -2,7 +2,7 @@ Welcome to the Wankowicz lab!
 
 As we are new, this and all documents are working documents. If you feel something is missing, add it to this document (no need to ask me). 
 
-This document's first part guides the lab, and the second part is a checklist of things to do on your first day, week, and month.
+This document's first part guides the lab, and the second part is a checklist of things to do on your first day, week, and month. Please see lab expectations [here](https://drive.google.com/drive/folders/16BMB7f1xe0v5tLFQDPUHT6oMD11Yr_5t). Please read the one associated with your job title -- you and Stephanie will sign this on day 1.  
 
 
 **1) Communication**
@@ -22,7 +22,7 @@ We track all project progress in GitHub using repositories. Each lab member will
 Wetlab protocols are shared within the google folder. Everyone should have access to everyone else’s lab protocols. Plasmid information will be tracked through Snapgene. 
 
 
-	
+
 
 **Before Day 1:**
 Please send Stephanie an email address, photograph, user IDs for desired organizations to display under your name (see website), and a 1-2 paragraph description to be added to the members page. 
