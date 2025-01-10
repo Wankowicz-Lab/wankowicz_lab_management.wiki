@@ -1,0 +1,19 @@
+Steps to get access to Whitney, our workstation
+
+* Open a web browser to https://structbio.vanderbilt.edu/useradd
+ login: sbrequest
+ password: welcomevsb
+* Fill out the form completely. Request a password that is at least 8 characters in length, has one number, and has one capitalized letter and is NOT the same as your Vanderbilt University e-password. Leave the shell as tcsh. Under the Email section fill in item #1 with your Vanderbilt email address, leave #2 blank.
+* For the associated lab, choose (or type in other) Wankowicz Lab.
+If you have an office addr and phone # please put that information into the fields. The home phone # is optional.
+* Click 'Continue' at bottom.
+* Check your information and once verified, click 'Submit' to send this.
+
+Once you get a confirmation mail that your username has been created, you can log onto the workstation using `ssh username@whitney.csb.vanderbilt.edu` and use your vunet ID password to log in.
+
+Whitney is also connected to the dors file management system on accre, so you can access dors by `cd dors/wankowicz_lab`
+
+The shell initializes with csh, while we work with bash for most of our scripts. So, to change your shell to bash run:
+
+`setenv SHELL /bin/bash`
+`exec /bin/bash --login`
