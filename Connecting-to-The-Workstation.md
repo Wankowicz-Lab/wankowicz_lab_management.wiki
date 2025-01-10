@@ -15,5 +15,4 @@ Whitney is also connected to the dors file management system on accre, so you ca
 
 The shell initializes with csh, while we work with bash for most of our scripts. So, to change your shell to bash run:
 
-`setenv SHELL /bin/bash`
-`exec /bin/bash --login`
+`setenv SHELL /bin/bash && exec /bin/bash --login`
