@@ -79,6 +79,8 @@ Meet 1:1 with every lab member to get to know them. Stephanie will reimburse foo
 
 Attend seminars around Vanderbilt - See the lab calendar or talk with Stephanie.
 
-Read the following key papers. They can all be found on Google Drive: 
+Read the following key papers:
+
+
 A Medicinal Chemist’s Guide to Molecular Interactions
 Making sense of chaos: Conformational Entropy
