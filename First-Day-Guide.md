@@ -16,9 +16,9 @@ The majority of the lab’s communication is through Slack. The only reason to c
 
 Below is information on trainings you will need to do. The lab has a first aid kit, an eye wash, and a chemical shower in the hallway. Please familiarize yourself with all items. If you think there is an emergency, do not hesitate to call me (781-572-1675). 
 
-**3) Project Progress**
+**3) Computational Project Progress**
 
-We track all project progress in GitHub using repositories. Each lab member will have a project tracker shared with Stephanie. Links to code, figure outputs, and ideas should be tracked through there (linking issues and project progress). Larger documents (papers, presentations, check-ins, proposals, ect) should be shared via google drive.
+We track all project progress in GitHub using repositories.  Links to code, figure outputs, and ideas should be tracked through there (linking issues and project progress). Larger documents (papers, presentations, check-ins, proposals, ect) should be shared via google drive.
 
 **4) Wetlab Protocols**
 
@@ -26,15 +26,18 @@ Wetlab protocols are shared within the google folder. Everyone should have acces
 
 
 
-
-**Before Day 1:**
+*Day 1:**
 Please send Stephanie an email address, photograph, user IDs for desired organizations to display under your name (see website), and a 1-2 paragraph description to be added to the members page. 
 
-Get on Slack (Stephanie should send you an invite)
-Get access to Google Drive folder/Github
+Get on Slack 
 
-**Day 1: **
+Get access to Google Drive folder
+
+Get access to Github
+
 Get connected to Vanderbilt's internet and computing resources
+
+Get account for workstations if applicable
 
 Wifi: You will connect and use VUGuest. The password is VUGuest.
 
@@ -45,16 +48,17 @@ The printer is LH735A. The DHCP address is 10.105.12.127. You must be connected 
 [Register with ACCRE and take appropriate training](https://help.accre.vanderbilt.edu/index.php?title=First_Time_Account_Setup)
 
 ACCRE Registration: https://dashboard.accre.vanderbilt.edu/
-See Stephanie’s bashrc file [here]()
 
 Get familiar with your computer
 
 Get a tour of the lab, Light Hall, and your desk!
 
-Get a key to the lab
+Get a key to the lab. 
 
 Get added to the lab calendar
 [Update your contact information](https://docs.google.com/spreadsheets/d/1U9Xqj8WStOJ9nssZ2Q6f8vopiObox8S1w1N4XCUOI2o/edit?gid=0#gid=0)
+
+Get added to the lab vacation calendar & mark any days you will be out of the lab on the google calendar (make an all day event).
 
 **Week 1:**
 Discuss project goals, papers to read, daily/weekly goals (we will meet more frequently when you are first getting set up!)
@@ -64,8 +68,6 @@ Complete all lab safety training.
 [Biosafety 101](https://www.vanderbilt.edu/ehs/training/#Biosafety-Training:~:text=in%20Oracle%20Learn.-,Click%20here.,-This%20course%20is)
 
 Set up weekly 1-on-1
-
-Mark any days you will be out of the lab on the google calendar (make an all day event).
 
 Request access to SBGrid for your computer (allow you to get things like coot, pymol, and other structure software): 
 https://sbgrid.org//members/registration/
