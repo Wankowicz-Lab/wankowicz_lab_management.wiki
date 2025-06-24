@@ -4,7 +4,9 @@ Once you have requested access, go [here to log in for the first time](https://h
 
 MAKE SURE YOU RESET YOUR PASSWORD (accre_password change)
 
-The majority of our work involves managing Conda environments (alternatively, miniconda or mamba). You can install either conda/miniconda/mamba using:
+## **Environments**
+
+The majority of our work involves managing Conda environments (alternatively, miniconda or mamba) or Python Virtual Enviroments. You can install either conda/miniconda/mamba using:
 
 Miniconda: `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`<br>
 Conda/Mamba: `wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh`
@@ -14,6 +16,23 @@ You can then install them by running `bash <shell_installer_file_you_just_downlo
 After this you want to run `miniforge/bin/conda init` and then exit and relogin to your shell.
 
 You can then create or activate your conda environment (`conda create -n my_env` and `conda activate my_env`).
+
+An easier method to create virtual environments is using Python `venv`, natively or through `uv`.
+
+Vanilla python venv:
+
+`python -m venv /path/to/desired/venv`
+You can activate the environment by: `source /path/to/desired/venv/bin/activate`
+
+Using `uv`:
+
+`uv` is a rust-based python package manager that tends to run `venv` and `pip` install much faster.
+
+Install `uv`: `pip install uv`
+Install venv using uv: `uv venv --python 3.12.0`
+Activate environment: `source /path/to/venv/bin/activate`
+
+You can then install packages by using `uv pip install package_name`
 
 ## **Running Jupyter Notebooks:**
 
