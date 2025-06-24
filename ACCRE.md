@@ -21,15 +21,15 @@ An easier method to create virtual environments is using Python `venv`, natively
 
 Vanilla python venv:
 
-`python -m venv /path/to/desired/venv`
+`python -m venv /path/to/desired/venv`<br>
 You can activate the environment by: `source /path/to/desired/venv/bin/activate`
 
 Using `uv`:
 
 `uv` is a rust-based python package manager that tends to run `venv` and `pip` install much faster.
 
-Install `uv`: `pip install uv`
-Install venv using uv: `uv venv --python 3.12.0`
+Install `uv`: `pip install uv`<br>
+Install venv using uv: `uv venv --python 3.12.0`<br>
 Activate environment: `source /path/to/venv/bin/activate`
 
 You can then install packages by using `uv pip install package_name`
