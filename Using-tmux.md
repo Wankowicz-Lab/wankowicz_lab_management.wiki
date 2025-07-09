@@ -30,7 +30,7 @@ In the image below, `trial` and `trial2` are two separate windows, and you can s
 
 Here are some of the most important commands:
 
-* `tmux new -s session_name`
+* `tmux new -s session_name` : create a new `tmux` session
 * `tmux a -t session_name` : attaches to an existing session
 * `tmux a -t MY_SESSION -d` : attaches to existing session and resizes the window appropriately by detaching other instances of the session
 * `exit` : end the `tmux` session when you're in it
