@@ -17,4 +17,6 @@ The shell initializes with csh, while we work with bash for most of our scripts.
 
 `setenv SHELL /bin/bash && exec /bin/bash --login`
 
-The above is a temporary fix. Let Stephanie or Vratin know that you have access to Whitney and we can ask the sys-admin to change your system to bash. (or you can mail him yourself -- ousmane.barry@vanderbilt.edu)
+The above is a temporary fix. Let Stephanie or Vratin know that you have access to Whitney and we can ask the sys-admin to change your system to bash. 
+
+Mail [support@csb.vanderbilt.edu](mailto:support@csb.vanderbilt.edu) for any issues.
