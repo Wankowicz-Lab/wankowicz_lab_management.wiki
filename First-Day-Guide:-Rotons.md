@@ -6,16 +6,16 @@ This document's first part guides the lab, and the second part is a checklist of
 
 
 **1) Communication**
-The majority of the lab’s communication is through Slack. The only reason to contact me via email is if you are communicating with me and someone else on Slack. If you are working with someone and you want to connect with them through Slack - let me know. We can connect their account or get them one.
+The majority of the lab’s communication is through Slack. The only reason to contact me via email is if you are communicating with me and someone else on Slack. If you are working with someone and you want to connect with them through Slack, let me know. We can connect their account or get them one.
 
 **2) Lab Safety**
-The lab has a first aid kit, an eye wash, and a chemical shower in the hallway. Please familiarize yourself with all items. If you think there is an emergency, do not hesitate to call me (781-572-1675). 
+The lab has a first aid kit, an eye wash, and a chemical shower in the hallway. Please familiarize yourself with all items. If there is an emergency, your first stop is to the VUMC ER (across the street) and then call me (781-572-1675). Always follow a buddy system to the ER. 
 
 **3) Project Progress: Github**
 We track all project progress in GitHub using the projects feature. Each lab member will share a project tracker with Stephanie. Links to code, figure outputs, and protocols should be tracked there (linking issues and project progress).
 
 **4) Wetlab Protocols**
-Wetlab protocols are shared within the google folder. Everyone should have access to everyone else’s lab protocols. Plasmid information will be tracked through Snapgene. 
+Wetlab protocols are shared within the Google folder. Everyone should have access to everyone else’s lab protocols. Plasmid information will be tracked through Snapgene. Additionally, you are expected to keep a lab notebook tracking what you are doing daily. This should be 
 
 **5)Papers**
 You will find many papers roughly organized by project in the drive or share in slack channels. I think these papers are relevant to a project – background information or parallel approaches. If you are working on a project, you should be reading those papers.
@@ -25,7 +25,7 @@ You will find many papers roughly organized by project in the drive or share in 
 
 Get on Slack (Stephanie should send you an invite)
 
-Get access to Wankowicz lab github
+Get access to the Wankowicz lab GitHub
 
 **Day 1:**
 
@@ -41,8 +41,6 @@ The printer is LH735A. The DHCP address is 10.105.12.127. You must be connected 
 
 See Stephanie’s bashrc file as an example in the wiki. Copy/edit as you wish
 
-Make a GitHub account and be added to the Wankowicz Lab GitHub 
-
 Get added to the lab calendar
 
 [Update your contact information](https://docs.google.com/spreadsheets/d/1U9Xqj8WStOJ9nssZ2Q6f8vopiObox8S1w1N4XCUOI2o/edit?gid=0#gid=0)
@@ -55,7 +53,9 @@ Discuss project goals, papers to read, daily/weekly goals (we will meet more fre
 
 Set up weekly 1-on-1
 
-Mark any days you will be out of the lab on the google calendar (make an all-day event) 
+Mark any days you will be out of the lab on the Google calendar (make an all-day event) 
+
+Determine how you will communicate with your rotation supervisor.
 
 **During the rotation:**
 
