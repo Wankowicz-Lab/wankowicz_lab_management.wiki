@@ -70,7 +70,7 @@ Complete all lab safety training.
 Set up weekly 1-on-1
 
 Request access to SBGrid for your computer (allow you to get things like coot, pymol, and other structure software): 
-https://sbgrid.org//members/registration/
+https://sbgrid.org/registration/register/
 
 **Month 1:**
 Meet 1:1 with every lab member to get to know them. Stephanie will reimburse food and drink up to $10/person per meeting.
