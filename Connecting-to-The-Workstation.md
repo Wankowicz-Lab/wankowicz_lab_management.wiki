@@ -13,7 +13,7 @@ Once you get a confirmation mail that your username has been created, you can lo
 
 The workstations are also connected to the dors file management system on accre, so you can access dors by `cd dors/wankowicz_lab`
 
-The shell initializes with csh, while we work with bash for most of our scripts. So, to change your shell to bash run:
+The shell might initialize with csh (check this), while we work with bash for most of our scripts. So, to change your shell to bash (if needed) run:
 
 `setenv SHELL /bin/bash && exec /bin/bash --login`
 
