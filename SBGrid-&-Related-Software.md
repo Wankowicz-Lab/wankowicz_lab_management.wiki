@@ -8,7 +8,7 @@ You will receive an e-mail once your request is approved, with the download and 
 
 # SBGrid on Everest
 
-SBGrid associated software can be installed and accesses (CCP4 importantly) on Everest. Activate it using `source /programs/sbgrid.shrc`.
+SBGrid associated software can be installed and accessed (CCP4 for example) on Everest. Activate it using `source /programs/sbgrid.shrc`.
 
 # Installing Coot (Mac)
 
