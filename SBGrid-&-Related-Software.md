@@ -6,6 +6,10 @@ Submit your registration here <https://sbgrid.org/registration/register/>. You c
 
 You will receive an e-mail once your request is approved, with the download and log in details. Once you've downloaded SBGrid, you should be able to see a GUI that you can log into. This is where you download all the required software locally.
 
+# SBGrid on Everest
+
+SBGrid associated software can be installed and accesses (CCP4 importantly) on Everest. Activate it using `source /programs/sbgrid.shrc`.
+
 # Installing Coot (Mac)
 
 Coot allows us to visualize and process electron density maps and other crystallographic data files. 
